@@ -30,8 +30,6 @@ Here are some of the courses and learning paths I've completed or studied.
 - Harvard CS50's Introduction to Programming with Python
 - Machine Learning Specialization — Andrew Ng
 - Harvard CS50's Introduction to Databases with SQL
-- Foundations of Cloud Computing: Models, Platforms, Services, and Careers — LinkedIn Learning
-
 
 
 ## 🚀 My Projects on GitHub

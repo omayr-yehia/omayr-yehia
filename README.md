@@ -52,8 +52,10 @@ Here are some of my projects:
 
 ## 📫 Connect With Me
 
-- https://github.com/omayr-yehia
-- **LinkedIn:** Omayr Yehia
+- GitHub: https://github.com/omayr-yehia
+- **LinkedIn:** [Omayr Yehia](https://www.linkedin.com/in/omayryehia
+
+)
 
 ---
 

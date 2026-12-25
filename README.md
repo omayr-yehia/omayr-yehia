@@ -20,7 +20,7 @@ I'm continuously developing my skills through hands-on projects and learning, wi
 - Git
 - Cloud Computing
 
----
+
 
 ## 🎓 Courses & Certificates
 

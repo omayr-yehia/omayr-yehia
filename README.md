@@ -50,7 +50,7 @@ Here are some of my projects:
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/omayr-yehia
-- **LinkedIn:** Omayr Yehia https://www.linkedin.com/in/omayryehia
+- **LinkedIn:** https://www.linkedin.com/in/omayryehia
 
 ---
 

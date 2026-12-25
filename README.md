@@ -6,7 +6,6 @@ I'm an aspiring AI Engineer passionate about building intelligent solutions and 
 
 I'm continuously developing my skills through hands-on projects and learning, with a focus on machine learning, LLMs, and cloud computing.
 
----
 
 ## 🛠️ Skills & Technologies
 
@@ -33,7 +32,7 @@ Here are some of the courses and learning paths I've completed or studied.
 - Harvard CS50's Introduction to Databases with SQL
 - Foundations of Cloud Computing: Models, Platforms, Services, and Careers — LinkedIn Learning
 
----
+
 
 ## 🚀 My Projects on GitHub
 
@@ -48,7 +47,7 @@ Here are some of my projects:
 | News Topic Classifier | Classifying news articles into topics using NLP techniques. | Python, NLP |
 | SMS Spam Collection | Detecting spam messages using text classification. | Python, NLP |
 
----
+
 
 ## 📫 Connect With Me
 
